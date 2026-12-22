@@ -3,70 +3,79 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Олена &amp; Максим — Запрошення на весілля</title>
-  <meta name="description" content="Інтерактивна листівка-запрошення на весілля Олени та Максима — 21 серпня 2027, Київ, Оранжерея ВДНГ." />
-  <meta name="theme-color" content="#F6F1EA" />
+  <title>Богдан Шифрук — 32.0 | Запрошення</title>
+  <meta name="description" content="Інтерактивне кіберпанк-запрошення на 32-річчя Богдана Шифрука — 23 жовтня 2027, Житомир." />
+  <meta name="theme-color" content="#070A10" />
 
   <!-- Open Graph / Попередній перегляд у месенджерах -->
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Олена & Максим — 21.08.2027" />
-  <meta property="og:description" content="Розділіть із нами теплий серпневий вечір під скляним небом оранжереї." />
-  <meta property="og:image" content="assets/hero-botanical.jpg" />
+  <meta property="og:title" content="Богдан Шифрук · 32 роки — 23.10.2027" />
+  <meta property="og:description" content="Кіберпанк-вечірка в Житомирі. Відкрий запрошення, обери напій і трек для DJ." />
+  <meta property="og:image" content="assets/hero-cyber.jpg" />
 
   <!-- Шрифти з повною підтримкою кирилиці -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600&display=swap"
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600&family=Unbounded:wght@400;600;700&display=swap"
     rel="stylesheet"
   />
 
   <link rel="stylesheet" href="styles.css" />
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><circle cx='32' cy='32' r='30' fill='%236E2C30'/><text x='32' y='40' text-anchor='middle' fill='%23F6F1EA' font-family='Georgia,serif' font-size='22'>ОМ</text></svg>" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='12' fill='%23070A10'/><rect x='4' y='4' width='56' height='56' rx='9' fill='none' stroke='%2319E3FF' stroke-width='2'/><text x='32' y='40' text-anchor='middle' fill='%2319E3FF' font-family='monospace' font-weight='700' font-size='22'>32</text></svg>" />
 </head>
 <body class="envelope-locked">
-  <!-- Тонкий індикатор прогресу прокрутки -->
+  <!-- Верхня неонова лінія прогресу прокрутки -->
   <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
 
-  <!-- Екран входу: інтерактивний конверт із сургучною печаткою -->
+  <!-- Екран входу: анімований кібер-конверт із голографічною печаткою -->
   <section class="envelope-screen" id="envelope-screen" aria-label="Відкрити запрошення">
     <div class="envelope-stage">
-      <p class="eyebrow envelope-eyebrow" data-config="eyebrow">Запрошуємо на весілля</p>
+      <p class="mono-tag envelope-eyebrow" data-config="protocolTag">ACCESS // PROTOCOL 32.0</p>
 
       <div class="envelope" id="envelope">
-        <!-- Задня внутрішня стінка конверта -->
+        <div class="envelope-corner tl" aria-hidden="true"></div>
+        <div class="envelope-corner tr" aria-hidden="true"></div>
+        <div class="envelope-corner bl" aria-hidden="true"></div>
+        <div class="envelope-corner br" aria-hidden="true"></div>
+
+        <!-- Внутрішній корпус конверта -->
         <div class="envelope-back" aria-hidden="true"></div>
 
-        <!-- Листівка всередині, що виїжджає вгору -->
+        <!-- Картка-пропуск, що виїжджає вгору -->
         <div class="envelope-letter" aria-hidden="true">
           <div class="letter-inner">
-            <span class="letter-monogram" data-config="monogram">О &amp; М</span>
-            <span class="letter-date" data-config="dateShort">21.08.2027</span>
+            <span class="letter-chip">LVL 32</span>
+            <span class="letter-monogram" data-config="monogram">БШ</span>
+            <span class="letter-date" data-config="dateShort">23.10.2027</span>
           </div>
         </div>
 
-        <!-- Бокові та нижній клапани -->
+        <!-- Складені карбонові клапани -->
         <div class="envelope-flap-left" aria-hidden="true"></div>
         <div class="envelope-flap-right" aria-hidden="true"></div>
         <div class="envelope-flap-bottom" aria-hidden="true"></div>
 
-        <!-- Верхній клапан, що розкривається у 3D -->
+        <!-- Верхній клапан (3D відкриття) -->
         <div class="envelope-flap-top" id="envelope-flap-top" aria-hidden="true"></div>
 
-        <!-- Інтерактивна сургучна печатка -->
+        <!-- Голографічна кнопка-печатка -->
         <button
           type="button"
-          class="wax-seal"
+          class="holo-seal"
           id="wax-seal"
-          aria-label="Натисніть, щоб відкрити конверт із запрошенням"
+          aria-label="Натисніть, щоб розблокувати та відкрити запрошення"
         >
-          <span class="wax-seal-ring" aria-hidden="true"></span>
-          <span class="wax-seal-monogram" data-config="monogram">О &amp; М</span>
+          <span class="holo-ring" aria-hidden="true"></span>
+          <span class="holo-core" aria-hidden="true">
+            <span class="holo-num" data-config="age">32</span>
+            <span class="holo-sub">OPEN</span>
+          </span>
         </button>
       </div>
 
       <button type="button" class="envelope-hint-btn" id="envelope-hint-btn">
-        <span data-config="envelopeHint">Натисніть на печатку</span>
+        <span data-config="envelopeHint">Торкнись голограми для доступу</span>
       </button>
     </div>
   </section>
@@ -77,24 +86,30 @@
 
       <!-- 1. Обкладинка -->
       <header class="hero-section" id="hero">
-        <p class="eyebrow reveal" data-config="eyebrow">Запрошуємо на весілля</p>
+        <div class="hero-meta reveal">
+          <span class="mono-tag" data-config="protocolTag">ACCESS // PROTOCOL 32.0</span>
+          <span class="status-live"><span class="status-dot" aria-hidden="true"></span>ONLINE</span>
+        </div>
+
+        <p class="eyebrow reveal reveal-delay-1" data-config="eyebrow">Запрошення на день народження</p>
 
         <h1 class="hero-names reveal reveal-delay-1" id="hero-names">
-          <span data-config="firstName">Олена</span>
-          <span class="hero-amp" data-config="separator">&amp;</span>
-          <span data-config="secondName">Максим</span>
+          <span data-config="firstName">Богдан</span>
+          <span class="hero-last" data-config="lastName">Шифрук</span>
         </h1>
 
-        <p class="hero-date reveal reveal-delay-2" data-config="dateLabel">
-          21 серпня 2027 · субота · Київ
+        <p class="hero-age reveal reveal-delay-2">
+          <span class="age-highlight">LVL <span data-config="age">32</span></span>
+          <span class="age-sep" aria-hidden="true">/</span>
+          <span data-config="dateLabel">23 жовтня 2027 · субота · Житомир</span>
         </p>
 
-        <figure class="hero-arch reveal reveal-delay-2">
+        <figure class="hero-frame reveal reveal-delay-2">
           <picture>
-            <source srcset="assets/hero-botanical.webp" type="image/webp" />
+            <source srcset="assets/hero-cyber.webp" type="image/webp" />
             <img
-              src="assets/hero-botanical.jpg"
-              alt="Білі садові троянди та гілочки евкаліпта на лляному столі в сонячному світлі"
+              src="assets/hero-cyber.jpg"
+              alt="Нічна футуристична тераса з неоновими ціановими та маджентовими лініями"
               width="960"
               height="1280"
               class="hero-image"
@@ -103,32 +118,38 @@
               fetchpriority="high"
             />
           </picture>
+          <span class="frame-caption mono-tag" aria-hidden="true">SECTOR // ZT-2027</span>
         </figure>
 
         <p class="hero-lead reveal" data-config="inviteLine">
-          Розділіть із нами теплий серпневий вечір під скляним небом оранжереї.
+          Система оновлюється до версії 32.0. Підключайся до неонової ночі в Житомирі — музика, напої та добрі люди в одному секторі.
         </p>
 
-        <!-- Лаконічний відлік до події -->
+        <!-- Зворотний відлік -->
         <div class="countdown reveal" id="countdown" aria-label="Зворотний відлік до події">
           <div class="countdown-unit">
             <span class="countdown-value" id="cd-days">—</span>
             <span class="countdown-label">днів</span>
           </div>
-          <span class="countdown-sep" aria-hidden="true"></span>
+          <span class="countdown-sep" aria-hidden="true">:</span>
           <div class="countdown-unit">
             <span class="countdown-value" id="cd-hours">—</span>
             <span class="countdown-label">годин</span>
           </div>
-          <span class="countdown-sep" aria-hidden="true"></span>
+          <span class="countdown-sep" aria-hidden="true">:</span>
           <div class="countdown-unit">
             <span class="countdown-value" id="cd-minutes">—</span>
             <span class="countdown-label">хвилин</span>
           </div>
+          <span class="countdown-sep" aria-hidden="true">:</span>
+          <div class="countdown-unit">
+            <span class="countdown-value" id="cd-seconds">—</span>
+            <span class="countdown-label">секунд</span>
+          </div>
         </div>
 
         <a href="#rsvp" class="btn-primary reveal" id="hero-rsvp-cta">
-          Підтвердити присутність
+          Підтвердити участь та обрати напої
         </a>
       </header>
 
@@ -137,13 +158,11 @@
       <!-- 2. Таймлайн -->
       <section class="section reveal" id="timeline" aria-labelledby="timeline-heading">
         <div class="section-header">
-          <p class="eyebrow">Програма дня</p>
+          <p class="mono-tag">01 // SCHEDULE</p>
           <h2 class="section-title" id="timeline-heading">Таймлайн</h2>
         </div>
 
-        <ol class="timeline-list" id="timeline-list">
-          <!-- Генерується з event-config.js -->
-        </ol>
+        <ol class="timeline-list" id="timeline-list"></ol>
       </section>
 
       <div class="section-divider" aria-hidden="true"></div>
@@ -151,20 +170,17 @@
       <!-- 3. Локація та дрес-код -->
       <section class="section" id="details" aria-labelledby="location-heading">
         <div class="details-grid">
-          <!-- Локація -->
           <article class="detail-block reveal">
-            <p class="eyebrow">Локація</p>
-            <h2 class="section-title" id="location-heading" data-config="locationName">
-              Ресторан «Оранжерея»
-            </h2>
-            <p class="detail-subtitle" data-config="locationArea">Парк ВДНГ, Київ</p>
+            <p class="mono-tag">02 // COORDINATES</p>
+            <h2 class="section-title" id="location-heading" data-config="locationName">Житомир · Сектор 32</h2>
+            <p class="detail-coords mono-tag" data-config="locationCoords">50.2547° N, 28.6587° E</p>
 
             <figure class="venue-frame">
               <picture>
-                <source srcset="assets/venue-orangery.webp" type="image/webp" />
+                <source srcset="assets/venue-cyber.webp" type="image/webp" />
                 <img
-                  src="assets/venue-orangery.jpg"
-                  alt="Скляна оранжерея у вечірньому парку серед дерев"
+                  src="assets/venue-cyber.jpg"
+                  alt="Темний лаунж-бар із неоновим ціановим підсвічуванням та панорамою нічного міста"
                   width="960"
                   height="720"
                   class="venue-image"
@@ -175,7 +191,7 @@
             </figure>
 
             <p class="venue-address" id="venue-address" data-config="locationAddress">
-              пр-т Академіка Глушкова, 1, Київ
+              м. Житомир (точну адресу додамо ближче до дати)
             </p>
 
             <div class="action-row">
@@ -189,42 +205,63 @@
                 Відкрити на карті
               </a>
               <button type="button" class="btn-ghost" id="copy-address-btn">
-                Скопіювати адресу
+                Скопіювати локацію
               </button>
             </div>
           </article>
 
-          <!-- Дрес-код -->
           <article class="detail-block dresscode-block reveal reveal-delay-1" aria-labelledby="dresscode-heading">
-            <p class="eyebrow">Дрес-код</p>
-            <h2 class="section-title" id="dresscode-heading" data-config="dressCodeTitle">
-              Garden Cocktail
-            </h2>
-            <p class="dresscode-note" data-config="dressCodeNote">
-              Будемо раді природним приглушеним відтінкам. Для газону радимо зручне взуття.
-            </p>
+            <p class="mono-tag">03 // VISUAL CODE</p>
+            <h2 class="section-title" id="dresscode-heading" data-config="dressCodeTitle">Cyber Casual / Neon Accent</h2>
+            <p class="dresscode-note" data-config="dressCodeNote"></p>
 
-            <ul class="swatch-row" id="swatch-row" aria-label="Рекомендована палітра">
-              <!-- Генерується з event-config.js -->
-            </ul>
+            <ul class="swatch-row" id="swatch-row" aria-label="Рекомендована палітра"></ul>
           </article>
         </div>
       </section>
 
       <div class="section-divider" aria-hidden="true"></div>
 
-      <!-- 4. Легкий інтерактив: трек для DJ -->
+      <!-- 4. Інтерактив 1: Дешифратор (міні-квіз на 3 питання) -->
+      <section class="section reveal" id="quiz-section" aria-labelledby="quiz-heading">
+        <div class="section-header">
+          <p class="mono-tag">04 // DECRYPTOR</p>
+          <h2 class="section-title" id="quiz-heading">Твоя роль на 32.0</h2>
+          <p class="section-sub">3 швидкі питання — дізнайся свій кібер-статус на вечірці.</p>
+        </div>
+
+        <div class="quiz-box" id="quiz-box">
+          <div class="quiz-progress-bar" aria-hidden="true">
+            <span class="quiz-progress-fill" id="quiz-progress-fill"></span>
+          </div>
+          <p class="quiz-step-label mono-tag" id="quiz-step-label">КРОК 1 / 3</p>
+          <h3 class="quiz-question" id="quiz-question"></h3>
+          <div class="quiz-options" id="quiz-options"></div>
+        </div>
+
+        <div class="quiz-result" id="quiz-result" hidden>
+          <p class="mono-tag quiz-result-tag">ПРОТОКОЛ ВИЗНАЧЕНО</p>
+          <h3 class="quiz-badge-title" id="quiz-badge-title"></h3>
+          <p class="quiz-badge-desc" id="quiz-badge-desc"></p>
+          <div class="action-row action-row-center">
+            <button type="button" class="btn-outline" id="copy-role-btn">Скопіювати статус</button>
+            <button type="button" class="btn-ghost" id="restart-quiz-btn">Пройти ще раз</button>
+          </div>
+        </div>
+      </section>
+
+      <div class="section-divider" aria-hidden="true"></div>
+
+      <!-- 5. Інтерактив 2: DJ Terminal -->
       <section class="section reveal" id="dj-poll" aria-labelledby="dj-heading">
         <div class="section-header">
-          <p class="eyebrow">Інтерактив</p>
+          <p class="mono-tag">05 // SOUND NODE</p>
           <h2 class="section-title" id="dj-heading">Трек для DJ</h2>
-          <p class="section-sub">Оберіть настрій або додайте свою пісню для танцполу.</p>
+          <p class="section-sub">Обери вайб або додай пісню в нічний плейлист.</p>
         </div>
 
         <form class="dj-form" id="dj-form" novalidate>
-          <div class="vibe-chips" id="vibe-chips" role="radiogroup" aria-label="Настрій музики">
-            <!-- Генерується з event-config.js -->
-          </div>
+          <div class="vibe-chips" id="vibe-chips" role="radiogroup" aria-label="Настрій музики"></div>
 
           <div class="dj-input-row">
             <label for="dj-track-input" class="sr-only">Виконавець і назва треку</label>
@@ -243,20 +280,18 @@
           <p class="field-error" id="dj-error" role="alert"></p>
         </form>
 
-        <ul class="track-list" id="track-list" aria-label="Запропоновані треки">
-          <!-- Генерується JS із збереженням у localStorage -->
-        </ul>
+        <ul class="track-list" id="track-list" aria-label="Запропоновані треки"></ul>
       </section>
 
       <div class="section-divider" aria-hidden="true"></div>
 
-      <!-- 5. Форма RSVP -->
+      <!-- 6. Опитувальник + RSVP (ім'я, статус, перелік напоїв, гості, примітки) -->
       <section class="section reveal" id="rsvp" aria-labelledby="rsvp-heading">
         <div class="section-header">
-          <p class="eyebrow">Відповідь гостя</p>
-          <h2 class="section-title" id="rsvp-heading">RSVP</h2>
+          <p class="mono-tag">06 // RSVP &amp; BAR TERMINAL</p>
+          <h2 class="section-title" id="rsvp-heading">Опитувальник</h2>
           <p class="section-sub">
-            Будемо вдячні за відповідь до <span data-config="rsvpDeadline">1 серпня 2027</span>.
+            Підтвердь присутність і відміть напої до <span data-config="rsvpDeadline">10 жовтня 2027</span>.
           </p>
         </div>
 
@@ -268,7 +303,7 @@
               id="rsvp-name"
               name="name"
               class="field-input"
-              placeholder="Наприклад, Анна Коваленко"
+              placeholder="Наприклад, Олександр Мельник"
               autocomplete="name"
               required
             />
@@ -276,7 +311,7 @@
           </div>
 
           <fieldset class="field-group">
-            <legend class="field-label">Статус</legend>
+            <legend class="field-label">Відмітка про присутність</legend>
             <div class="segmented" role="radiogroup" aria-label="Чи будете ви присутні">
               <button
                 type="button"
@@ -285,7 +320,7 @@
                 aria-pressed="true"
                 id="status-yes-btn"
               >
-                Буду з радістю
+                Буду
               </button>
               <button
                 type="button"
@@ -294,17 +329,32 @@
                 aria-pressed="false"
                 id="status-no-btn"
               >
-                На жаль, не зможу
+                Не буду
               </button>
             </div>
           </fieldset>
 
-          <div class="field-group" id="guests-group">
-            <span class="field-label">Кількість гостей</span>
-            <div class="stepper" aria-label="Вибір кількості гостей">
-              <button type="button" class="stepper-btn" id="guests-dec" aria-label="Зменшити">−</button>
-              <output class="stepper-value" id="guests-count" for="guests-dec guests-inc">1</output>
-              <button type="button" class="stepper-btn" id="guests-inc" aria-label="Збільшити">+</button>
+          <div id="attending-fields" class="attending-fields">
+            <fieldset class="field-group">
+              <legend class="field-label">Що бажаєш із напоїв? <span class="label-optional">(можна кілька)</span></legend>
+              <div class="drinks-grid" id="drinks-grid"></div>
+              <input
+                type="text"
+                id="rsvp-drink-custom"
+                name="customDrink"
+                class="field-input"
+                placeholder="Інший напій або уточнення (необов'язково)"
+                maxlength="120"
+              />
+            </fieldset>
+
+            <div class="field-group">
+              <span class="field-label">Кількість гостей</span>
+              <div class="stepper" aria-label="Вибір кількості гостей">
+                <button type="button" class="stepper-btn" id="guests-dec" aria-label="Зменшити">−</button>
+                <output class="stepper-value" id="guests-count" for="guests-dec guests-inc">1</output>
+                <button type="button" class="stepper-btn" id="guests-inc" aria-label="Збільшити">+</button>
+              </div>
             </div>
           </div>
 
@@ -316,20 +366,34 @@
               class="field-input field-textarea"
               rows="2"
               maxlength="240"
-              placeholder="Алергії, діти, трансфер або теплі слова"
+              placeholder="Алергії, побажання чи привітання"
             ></textarea>
           </div>
 
           <button type="submit" class="btn-primary btn-full" id="rsvp-submit-btn">
             Надіслати відповідь
           </button>
+
+          <a
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="external-form-link"
+            id="google-form-link"
+            hidden
+          >
+            Відкрити форму в Google Формах ↗
+          </a>
         </form>
 
-        <!-- Стан після підтвердження -->
+        <!-- VIP-перепустка після відправки -->
         <div class="rsvp-confirmation" id="rsvp-confirmation" hidden>
+          <p class="mono-tag pass-id" id="pass-id">PASS // #ZT-3201</p>
           <p class="confirm-mark" aria-hidden="true">✓</p>
-          <h3 class="confirm-title" id="confirm-title">Дякуємо!</h3>
+          <h3 class="confirm-title" id="confirm-title">Доступ підтверджено</h3>
           <p class="confirm-text" id="confirm-text"></p>
+          <div class="pass-drinks" id="pass-drinks" hidden></div>
+          <p class="sync-note" id="sync-note" hidden></p>
           <div class="action-row action-row-center">
             <button type="button" class="btn-outline" id="download-ics-btn">
               Додати в календар (.ics)
@@ -343,8 +407,10 @@
 
       <!-- Підвал -->
       <footer class="sheet-footer">
-        <p class="footer-monogram" data-config="monogram">О &amp; М</p>
-        <p class="footer-date" data-config="dateFooter">21 · 08 · 2027</p>
+        <p class="footer-monogram">
+          <span data-config="monogram">БШ</span> <span class="footer-lvl">32.0</span>
+        </p>
+        <p class="footer-date mono-tag" data-config="dateFooter">23 · 10 · 2027 // ZHYTOMYR</p>
         <button type="button" class="btn-link" id="replay-envelope-btn">
           Згорнути в конверт
         </button>
@@ -366,7 +432,7 @@
     <span class="sr-only" id="music-toggle-label">Увімкнути музику</span>
   </button>
 
-  <!-- Легкий тост для копіювання адреси / сповіщень -->
+  <!-- Легкий тост -->
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script src="event-config.js"></script>
