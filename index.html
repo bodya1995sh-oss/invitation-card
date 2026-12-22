@@ -3,35 +3,35 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Богдан Шифрук — 32.0 | Запрошення</title>
-  <meta name="description" content="Інтерактивне кіберпанк-запрошення на 32-річчя Богдана Шифрука — 23 жовтня 2027, Житомир." />
+  <title>Богдан Шифрук — 32 роки | Запрошення</title>
+  <meta name="description" content="Інтерактивна кіберпанк-листівка на 32-річчя Богдана Шифрука — 23 жовтня 2027, Житомир." />
   <meta name="theme-color" content="#070A10" />
 
-  <!-- Open Graph / Попередній перегляд у месенджерах -->
+  <!-- Попередній перегляд у месенджерах -->
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Богдан Шифрук · 32 роки — 23.10.2027" />
-  <meta property="og:description" content="Кіберпанк-вечірка в Житомирі. Відкрий запрошення, обери напій і трек для DJ." />
+  <meta property="og:description" content="Кіберпанк-вечірка в Житомирі. Відкрий запрошення, зіграй у міні-гру, обери напій і трек." />
   <meta property="og:image" content="assets/hero-cyber.jpg" />
 
-  <!-- Шрифти з повною підтримкою кирилиці -->
+  <!-- Єдиний стиль шрифту з повною підтримкою української кирилиці -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600&family=Unbounded:wght@400;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;500;600;700;800&display=swap"
     rel="stylesheet"
   />
 
   <link rel="stylesheet" href="styles.css" />
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='12' fill='%23070A10'/><rect x='4' y='4' width='56' height='56' rx='9' fill='none' stroke='%2319E3FF' stroke-width='2'/><text x='32' y='40' text-anchor='middle' fill='%2319E3FF' font-family='monospace' font-weight='700' font-size='22'>32</text></svg>" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='12' fill='%23070A10'/><rect x='4' y='4' width='56' height='56' rx='9' fill='none' stroke='%2319E3FF' stroke-width='2'/><text x='32' y='40' text-anchor='middle' fill='%2319E3FF' font-family='sans-serif' font-weight='700' font-size='22'>32</text></svg>" />
 </head>
 <body class="envelope-locked">
-  <!-- Верхня неонова лінія прогресу прокрутки -->
+  <!-- Неонова лінія прогресу прокрутки -->
   <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
 
   <!-- Екран входу: анімований кібер-конверт із голографічною печаткою -->
   <section class="envelope-screen" id="envelope-screen" aria-label="Відкрити запрошення">
     <div class="envelope-stage">
-      <p class="mono-tag envelope-eyebrow" data-config="protocolTag">ACCESS // PROTOCOL 32.0</p>
+      <p class="section-tag envelope-eyebrow" data-config="envelopeTag">ДОСТУП // ПРОТОКОЛ 32</p>
 
       <div class="envelope" id="envelope">
         <div class="envelope-corner tl" aria-hidden="true"></div>
@@ -39,43 +39,37 @@
         <div class="envelope-corner bl" aria-hidden="true"></div>
         <div class="envelope-corner br" aria-hidden="true"></div>
 
-        <!-- Внутрішній корпус конверта -->
         <div class="envelope-back" aria-hidden="true"></div>
 
-        <!-- Картка-пропуск, що виїжджає вгору -->
         <div class="envelope-letter" aria-hidden="true">
           <div class="letter-inner">
-            <span class="letter-chip">LVL 32</span>
+            <span class="letter-chip">РІВЕНЬ 32</span>
             <span class="letter-monogram" data-config="monogram">БШ</span>
             <span class="letter-date" data-config="dateShort">23.10.2027</span>
           </div>
         </div>
 
-        <!-- Складені карбонові клапани -->
         <div class="envelope-flap-left" aria-hidden="true"></div>
         <div class="envelope-flap-right" aria-hidden="true"></div>
         <div class="envelope-flap-bottom" aria-hidden="true"></div>
-
-        <!-- Верхній клапан (3D відкриття) -->
         <div class="envelope-flap-top" id="envelope-flap-top" aria-hidden="true"></div>
 
-        <!-- Голографічна кнопка-печатка -->
         <button
           type="button"
           class="holo-seal"
           id="wax-seal"
-          aria-label="Натисніть, щоб розблокувати та відкрити запрошення"
+          aria-label="Натисніть, щоб відкрити запрошення"
         >
           <span class="holo-ring" aria-hidden="true"></span>
           <span class="holo-core" aria-hidden="true">
             <span class="holo-num" data-config="age">32</span>
-            <span class="holo-sub">OPEN</span>
+            <span class="holo-sub">ВІДКРИТИ</span>
           </span>
         </button>
       </div>
 
       <button type="button" class="envelope-hint-btn" id="envelope-hint-btn">
-        <span data-config="envelopeHint">Торкнись голограми для доступу</span>
+        <span data-config="envelopeHint">Торкнись печатки, щоб відкрити</span>
       </button>
     </div>
   </section>
@@ -87,8 +81,8 @@
       <!-- 1. Обкладинка -->
       <header class="hero-section" id="hero">
         <div class="hero-meta reveal">
-          <span class="mono-tag" data-config="protocolTag">ACCESS // PROTOCOL 32.0</span>
-          <span class="status-live"><span class="status-dot" aria-hidden="true"></span>ONLINE</span>
+          <span class="section-tag" data-config="protocolTag">ЗАПРОШЕННЯ // ПРОТОКОЛ 32</span>
+          <span class="status-live"><span class="status-dot" aria-hidden="true"></span>НА ЗВ'ЯЗКУ</span>
         </div>
 
         <p class="eyebrow reveal reveal-delay-1" data-config="eyebrow">Запрошення на день народження</p>
@@ -99,7 +93,7 @@
         </h1>
 
         <p class="hero-age reveal reveal-delay-2">
-          <span class="age-highlight">LVL <span data-config="age">32</span></span>
+          <span class="age-highlight"><span data-config="age">32</span> РОКИ</span>
           <span class="age-sep" aria-hidden="true">/</span>
           <span data-config="dateLabel">23 жовтня 2027 · субота · Житомир</span>
         </p>
@@ -109,7 +103,7 @@
             <source srcset="assets/hero-cyber.webp" type="image/webp" />
             <img
               src="assets/hero-cyber.jpg"
-              alt="Нічна футуристична тераса з неоновими ціановими та маджентовими лініями"
+              alt="Дві стильні дівчини в неонових куртках у стилі кіберпанк на нічному даху міста"
               width="960"
               height="1280"
               class="hero-image"
@@ -118,11 +112,11 @@
               fetchpriority="high"
             />
           </picture>
-          <span class="frame-caption mono-tag" aria-hidden="true">SECTOR // ZT-2027</span>
+          <span class="frame-caption section-tag" aria-hidden="true">ЖИТОМИР // 2027</span>
         </figure>
 
         <p class="hero-lead reveal" data-config="inviteLine">
-          Система оновлюється до версії 32.0. Підключайся до неонової ночі в Житомирі — музика, напої та добрі люди в одному секторі.
+          Система оновлюється до версії 32. Приєднуйся до неонової ночі в Житомирі — драйвова музика, напої, міні-гра та свої люди в одному місці.
         </p>
 
         <!-- Зворотний відлік -->
@@ -158,7 +152,7 @@
       <!-- 2. Таймлайн -->
       <section class="section reveal" id="timeline" aria-labelledby="timeline-heading">
         <div class="section-header">
-          <p class="mono-tag">01 // SCHEDULE</p>
+          <p class="section-tag">01 // РОЗКЛАД</p>
           <h2 class="section-title" id="timeline-heading">Таймлайн</h2>
         </div>
 
@@ -171,16 +165,16 @@
       <section class="section" id="details" aria-labelledby="location-heading">
         <div class="details-grid">
           <article class="detail-block reveal">
-            <p class="mono-tag">02 // COORDINATES</p>
+            <p class="section-tag">02 // КООРДИНАТИ</p>
             <h2 class="section-title" id="location-heading" data-config="locationName">Житомир · Сектор 32</h2>
-            <p class="detail-coords mono-tag" data-config="locationCoords">50.2547° N, 28.6587° E</p>
+            <p class="detail-coords section-tag" data-config="locationCoords">50.2547° пн. ш., 28.6587° сх. д.</p>
 
             <figure class="venue-frame">
               <picture>
                 <source srcset="assets/venue-cyber.webp" type="image/webp" />
                 <img
                   src="assets/venue-cyber.jpg"
-                  alt="Темний лаунж-бар із неоновим ціановим підсвічуванням та панорамою нічного міста"
+                  alt="Гарна дівчина за музичним пультом у темному неоновому лаунж-барі з видом на нічне місто"
                   width="960"
                   height="720"
                   class="venue-image"
@@ -211,8 +205,8 @@
           </article>
 
           <article class="detail-block dresscode-block reveal reveal-delay-1" aria-labelledby="dresscode-heading">
-            <p class="mono-tag">03 // VISUAL CODE</p>
-            <h2 class="section-title" id="dresscode-heading" data-config="dressCodeTitle">Cyber Casual / Neon Accent</h2>
+            <p class="section-tag">03 // СТИЛЬ</p>
+            <h2 class="section-title" id="dresscode-heading" data-config="dressCodeTitle">Кіберпанк · Неоновий акцент</h2>
             <p class="dresscode-note" data-config="dressCodeNote"></p>
 
             <ul class="swatch-row" id="swatch-row" aria-label="Рекомендована палітра"></ul>
@@ -222,11 +216,67 @@
 
       <div class="section-divider" aria-hidden="true"></div>
 
-      <!-- 4. Інтерактив 1: Дешифратор (міні-квіз на 3 питання) -->
+      <!-- 4. Міні-гра: літачок проти прибульців -->
+      <section class="section reveal" id="arcade-section" aria-labelledby="arcade-heading">
+        <div class="section-header">
+          <p class="section-tag">04 // МІНІ-ГРА</p>
+          <h2 class="section-title" id="arcade-heading">Захист вечірки</h2>
+          <p class="section-sub">Керуй літачком і збивай прибульців, що летять на Житомир.</p>
+        </div>
+
+        <div class="game-shell">
+          <div class="game-hud">
+            <div class="hud-stat">
+              <span class="hud-label">РАХУНОК</span>
+              <span class="hud-value" id="game-score">0</span>
+            </div>
+            <div class="hud-stat">
+              <span class="hud-label">ХВИЛЯ</span>
+              <span class="hud-value" id="game-wave">1</span>
+            </div>
+            <div class="hud-stat">
+              <span class="hud-label">ЩИТИ</span>
+              <span class="hud-value hud-lives" id="game-lives">♥♥♥</span>
+            </div>
+            <div class="hud-stat">
+              <span class="hud-label">РЕКОРД</span>
+              <span class="hud-value" id="game-best">0</span>
+            </div>
+          </div>
+
+          <div class="game-stage" id="game-stage">
+            <canvas
+              id="game-canvas"
+              width="480"
+              height="380"
+              aria-label="Міні-гра: літачок відбиває атаку прибульців"
+            ></canvas>
+
+            <div class="game-overlay" id="game-overlay">
+              <p class="section-tag" id="game-overlay-tag">НЕОНОВА АТАКА</p>
+              <h3 class="game-overlay-title" id="game-overlay-title">Знищ усіх прибульців!</h3>
+              <p class="game-overlay-text" id="game-overlay-text">
+                Пальцем або мишкою веди літачок — постріли йдуть автоматично. На клавіатурі: стрілки ← → або клавіші А / Д.
+              </p>
+              <button type="button" class="btn-primary" id="game-start-btn">Почати гру</button>
+            </div>
+          </div>
+
+          <div class="game-controls">
+            <button type="button" class="game-ctrl-btn" id="game-left-btn" aria-label="Вліво">◀ Вліво</button>
+            <button type="button" class="game-ctrl-btn" id="game-pause-btn" aria-label="Пауза">Пауза</button>
+            <button type="button" class="game-ctrl-btn" id="game-right-btn" aria-label="Вправо">Вправо ▶</button>
+          </div>
+        </div>
+      </section>
+
+      <div class="section-divider" aria-hidden="true"></div>
+
+      <!-- 5. Міні-квіз «Твоя роль на святі» -->
       <section class="section reveal" id="quiz-section" aria-labelledby="quiz-heading">
         <div class="section-header">
-          <p class="mono-tag">04 // DECRYPTOR</p>
-          <h2 class="section-title" id="quiz-heading">Твоя роль на 32.0</h2>
+          <p class="section-tag">05 // ДЕШИФРАТОР</p>
+          <h2 class="section-title" id="quiz-heading">Твоя роль на святі</h2>
           <p class="section-sub">3 швидкі питання — дізнайся свій кібер-статус на вечірці.</p>
         </div>
 
@@ -234,13 +284,13 @@
           <div class="quiz-progress-bar" aria-hidden="true">
             <span class="quiz-progress-fill" id="quiz-progress-fill"></span>
           </div>
-          <p class="quiz-step-label mono-tag" id="quiz-step-label">КРОК 1 / 3</p>
+          <p class="quiz-step-label section-tag" id="quiz-step-label">КРОК 1 / 3</p>
           <h3 class="quiz-question" id="quiz-question"></h3>
           <div class="quiz-options" id="quiz-options"></div>
         </div>
 
         <div class="quiz-result" id="quiz-result" hidden>
-          <p class="mono-tag quiz-result-tag">ПРОТОКОЛ ВИЗНАЧЕНО</p>
+          <p class="section-tag quiz-result-tag">СТАТУС ВИЗНАЧЕНО</p>
           <h3 class="quiz-badge-title" id="quiz-badge-title"></h3>
           <p class="quiz-badge-desc" id="quiz-badge-desc"></p>
           <div class="action-row action-row-center">
@@ -252,12 +302,12 @@
 
       <div class="section-divider" aria-hidden="true"></div>
 
-      <!-- 5. Інтерактив 2: DJ Terminal -->
+      <!-- 6. Трек для вечірки -->
       <section class="section reveal" id="dj-poll" aria-labelledby="dj-heading">
         <div class="section-header">
-          <p class="mono-tag">05 // SOUND NODE</p>
-          <h2 class="section-title" id="dj-heading">Трек для DJ</h2>
-          <p class="section-sub">Обери вайб або додай пісню в нічний плейлист.</p>
+          <p class="section-tag">06 // ПЛЕЙЛИСТ</p>
+          <h2 class="section-title" id="dj-heading">Трек для вечірки</h2>
+          <p class="section-sub">Обери настрій або додай улюблену пісню в нічний список.</p>
         </div>
 
         <form class="dj-form" id="dj-form" novalidate>
@@ -285,10 +335,10 @@
 
       <div class="section-divider" aria-hidden="true"></div>
 
-      <!-- 6. Опитувальник + RSVP (ім'я, статус, перелік напоїв, гості, примітки) -->
+      <!-- 7. Опитувальник + перелік напоїв -->
       <section class="section reveal" id="rsvp" aria-labelledby="rsvp-heading">
         <div class="section-header">
-          <p class="mono-tag">06 // RSVP &amp; BAR TERMINAL</p>
+          <p class="section-tag">07 // ОПИТУВАННЯ ТА БАР</p>
           <h2 class="section-title" id="rsvp-heading">Опитувальник</h2>
           <p class="section-sub">
             Підтвердь присутність і відміть напої до <span data-config="rsvpDeadline">10 жовтня 2027</span>.
@@ -382,13 +432,13 @@
             id="google-form-link"
             hidden
           >
-            Відкрити форму в Google Формах ↗
+            Відкрити опитувальник окремо ↗
           </a>
         </form>
 
-        <!-- VIP-перепустка після відправки -->
+        <!-- Перепустка гостя після відправки -->
         <div class="rsvp-confirmation" id="rsvp-confirmation" hidden>
-          <p class="mono-tag pass-id" id="pass-id">PASS // #ZT-3201</p>
+          <p class="section-tag pass-id" id="pass-id">ПЕРЕПУСТКА // #ЖТ-3201</p>
           <p class="confirm-mark" aria-hidden="true">✓</p>
           <h3 class="confirm-title" id="confirm-title">Доступ підтверджено</h3>
           <p class="confirm-text" id="confirm-text"></p>
@@ -396,7 +446,7 @@
           <p class="sync-note" id="sync-note" hidden></p>
           <div class="action-row action-row-center">
             <button type="button" class="btn-outline" id="download-ics-btn">
-              Додати в календар (.ics)
+              Додати в календар
             </button>
             <button type="button" class="btn-ghost" id="edit-rsvp-btn">
               Змінити відповідь
@@ -408,9 +458,9 @@
       <!-- Підвал -->
       <footer class="sheet-footer">
         <p class="footer-monogram">
-          <span data-config="monogram">БШ</span> <span class="footer-lvl">32.0</span>
+          <span data-config="monogram">БШ</span> <span class="footer-lvl">32</span>
         </p>
-        <p class="footer-date mono-tag" data-config="dateFooter">23 · 10 · 2027 // ZHYTOMYR</p>
+        <p class="footer-date section-tag" data-config="dateFooter">23 · 10 · 2027 · ЖИТОМИР</p>
         <button type="button" class="btn-link" id="replay-envelope-btn">
           Згорнути в конверт
         </button>
@@ -418,7 +468,7 @@
     </main>
   </div>
 
-  <!-- Плаваюча кнопка увімкнення/вимкнення музики -->
+  <!-- Плаваюча кнопка драйвової музики -->
   <button
     type="button"
     class="music-fab"
@@ -432,7 +482,7 @@
     <span class="sr-only" id="music-toggle-label">Увімкнути музику</span>
   </button>
 
-  <!-- Легкий тост -->
+  <!-- Повідомлення -->
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script src="event-config.js"></script>
